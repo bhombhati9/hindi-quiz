@@ -1,0 +1,1626 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शिक्षा मनोविज्ञान : बाल विकास, अवस्थाएँ एवं चलन कौशल (50 प्रश्न लाइव क्विज़)</title>
+  <!-- Google Fonts: Noto Sans Devanagari & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Devanagari"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            tgBlue: '#2AABEE',
+            tgDarkBlue: '#229ED9',
+            tgBg: '#E4EBF2',
+            tgCardDark: '#17212B',
+            tgBubbleDark: '#182533',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* टेलीग्राम चैट बैकग्राउंड पैटर्न */
+    .tg-wallpaper {
+      background-color: #e4ebf2;
+      background-image: radial-gradient(#2aabee22 1.25px, transparent 1.25px),
+        radial-gradient(#229ed918 1.25px, #e4ebf2 1.25px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+    .dark .tg-wallpaper {
+      background-color: #0e1621;
+      background-image: radial-gradient(#2aabee1c 1.25px, transparent 1.25px),
+        radial-gradient(#17212b 1.25px, #0e1621 1.25px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.97); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .animate-pop-in {
+      animation: popIn 0.25s ease-out forwards;
+    }
+
+    /* टेलीग्राम पोल प्रतिशत बार ट्रांज़िशन */
+    .poll-bar-fill {
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(42, 171, 238, 0.45);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="tg-wallpaper text-slate-800 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200 selection:bg-sky-500 selection:text-white">
+
+  <!-- टोस्ट नोटिफिकेशन बॉक्स -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+  <!-- फ़्लोटिंग क्विक-जंप बटन (सीधे परिणाम पर जाने हेतु) -->
+  <button type="button" onclick="showFinalResult()" title="सीधे अंतिम परिणाम व गलतियों पर जाएँ"
+    class="fixed bottom-5 left-4 z-40 px-3.5 py-2.5 rounded-full bg-[#229ED9] hover:bg-[#2AABEE] text-white text-xs sm:text-sm font-bold shadow-lg shadow-sky-600/30 flex items-center gap-1.5 transition active:scale-95 cursor-pointer">
+    <span>📊 परिणाम देखें</span>
+  </button>
+
+  <!-- स्टिकी टेलीग्राम हेडर -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-[#17212B]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800 shadow-sm">
+    <div class="max-w-4xl mx-auto px-3 sm:px-5 py-2.5">
+      <!-- शीर्ष पंक्ति: चैनल का नाम और थीम टॉगल -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-tr from-[#229ED9] to-[#2AABEE] flex items-center justify-center text-white font-extrabold text-base sm:text-lg shadow-md shrink-0">
+            मनो
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5">
+              <h1 class="text-sm sm:text-base md:text-lg font-extrabold text-slate-900 dark:text-white truncate">
+                शिक्षा मनोविज्ञान : बाल विकास, अवस्थाएँ एवं चलन कौशल
+              </h1>
+              <svg class="w-4 h-4 text-[#2AABEE] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.9 14.5L6 12.4l1.4-1.4 2.7 2.7 6.5-6.5 1.4 1.4-7.9 7.9z"/>
+              </svg>
+            </div>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
+              REET / CTET लाइव क्विज़ बॉट • कुल 50 प्रश्न • सही: +1 | गलत: -1/3 अंक
+            </p>
+          </div>
+        </div>
+
+        <!-- थीम टॉगल बटन -->
+        <button id="theme-toggle" type="button" title="डार्क / लाइट थीम बदलें"
+          class="p-2 sm:px-3 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition shrink-0 cursor-pointer">
+          <span id="theme-icon-dark" class="hidden text-xs sm:text-sm font-bold">☀️ लाइट</span>
+          <span id="theme-icon-light" class="text-xs sm:text-sm font-bold">🌙 डार्क</span>
+        </button>
+      </div>
+
+      <!-- हेडर सोशल मीडिया लिंक्स (Instagram @bhombhati9 व Telegram @bhombhati) + कॉपी बटन -->
+      <div class="mt-2 pt-2 border-t border-slate-100 dark:border-slate-800/80 flex flex-wrap items-center justify-between gap-2">
+        <!-- Instagram -->
+        <div class="flex items-center gap-1.5 bg-gradient-to-r from-pink-500/10 via-purple-500/10 to-amber-500/10 dark:from-pink-500/20 dark:to-amber-500/20 border border-pink-300/60 dark:border-pink-500/30 rounded-full pl-2.5 pr-1.5 py-1">
+          <a href="https://instagram.com/bhombhati9" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-pink-700 dark:text-pink-300 hover:underline">
+            <svg class="w-4 h-4 text-pink-600 dark:text-pink-400 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+            </svg>
+            <span>Instagram: @bhombhati9</span>
+          </a>
+          <button type="button" onclick="copySocialLink('https://instagram.com/bhombhati9', 'Instagram (@bhombhati9)')"
+            class="ml-1 px-2.5 py-0.5 rounded-full bg-pink-600 hover:bg-pink-700 active:scale-95 text-white text-[11px] font-bold shadow-sm transition cursor-pointer">
+            📋 कॉपी
+          </button>
+        </div>
+
+        <!-- Telegram -->
+        <div class="flex items-center gap-1.5 bg-sky-500/10 dark:bg-sky-500/20 border border-sky-300/60 dark:border-sky-500/30 rounded-full pl-2.5 pr-1.5 py-1">
+          <a href="https://t.me/bhombhati" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-sky-700 dark:text-sky-300 hover:underline">
+            <svg class="w-4 h-4 text-[#2AABEE] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Telegram: @bhombhati</span>
+          </a>
+          <button type="button" onclick="copySocialLink('https://t.me/bhombhati', 'Telegram (@bhombhati)')"
+            class="ml-1 px-2.5 py-0.5 rounded-full bg-[#2AABEE] hover:bg-[#229ED9] active:scale-95 text-white text-[11px] font-bold shadow-sm transition cursor-pointer">
+            📋 कॉपी
+          </button>
+        </div>
+      </div>
+
+      <!-- रियलटाइम लाइव स्कोरबोर्ड और प्रगति पट्टी -->
+      <div class="mt-2 pt-2 border-t border-slate-100 dark:border-slate-800/80 space-y-2">
+        <div class="grid grid-cols-5 gap-1 sm:gap-2.5 text-center">
+          <div class="bg-slate-100/90 dark:bg-slate-800/90 rounded-xl py-1 px-1.5">
+            <div class="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400">कुल प्रश्न</div>
+            <div id="stat-total" class="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-white">50</div>
+          </div>
+          <div class="bg-emerald-500/10 dark:bg-emerald-500/20 rounded-xl py-1 px-1.5">
+            <div class="text-[10px] sm:text-xs text-emerald-700 dark:text-emerald-300">सही (+1)</div>
+            <div id="stat-correct" class="text-xs sm:text-sm font-extrabold text-emerald-600 dark:text-emerald-400">0</div>
+          </div>
+          <div class="bg-rose-500/10 dark:bg-rose-500/20 rounded-xl py-1 px-1.5">
+            <div class="text-[10px] sm:text-xs text-rose-700 dark:text-rose-300">गलत (-1/3)</div>
+            <div id="stat-wrong" class="text-xs sm:text-sm font-extrabold text-rose-600 dark:text-rose-400">0</div>
+          </div>
+          <div class="bg-amber-500/10 dark:bg-amber-500/20 rounded-xl py-1 px-1.5">
+            <div class="text-[10px] sm:text-xs text-amber-700 dark:text-amber-300">अनुत्तरित</div>
+            <div id="stat-unanswered" class="text-xs sm:text-sm font-extrabold text-amber-600 dark:text-amber-400">50</div>
+          </div>
+          <div class="bg-sky-500/15 dark:bg-sky-500/25 rounded-xl py-1 px-1.5 border border-sky-400/30">
+            <div class="text-[10px] sm:text-xs text-sky-700 dark:text-sky-300">शुद्ध स्कोर</div>
+            <div id="stat-score" class="text-xs sm:text-sm font-extrabold text-[#229ED9] dark:text-[#2AABEE]">0.00</div>
+          </div>
+        </div>
+
+        <!-- लाइव प्रोग्रेस बार -->
+        <div class="w-full bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+          <div id="live-progress-bar" class="bg-gradient-to-r from-[#229ED9] to-[#2AABEE] h-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- मुख्य टेलीग्राम चैट एवं क्विज़ फ़ीड -->
+  <main class="flex-1 max-w-4xl w-full mx-auto px-3 sm:px-5 py-5 space-y-5">
+
+    <!-- टेलीग्राम बॉट स्वागत संदेश -->
+    <div class="flex items-start gap-2.5 animate-pop-in">
+      <div class="w-8 h-8 rounded-full bg-[#2AABEE] text-white font-extrabold text-xs flex items-center justify-center shrink-0 mt-1 shadow">
+        बॉट
+      </div>
+      <div class="bg-white dark:bg-[#17212B] rounded-2xl rounded-tl-none p-4 shadow-sm border border-slate-200/70 dark:border-slate-800 max-w-3xl">
+        <div class="flex items-center justify-between gap-3 mb-1">
+          <span class="text-xs font-extrabold text-[#229ED9] dark:text-[#2AABEE]">REET / CTET परीक्षा क्विज़ बॉट</span>
+          <span class="text-[11px] text-slate-400">रियलटाइम मूल्यांकन</span>
+        </div>
+        <p class="text-sm sm:text-base text-slate-700 dark:text-slate-200 leading-relaxed">
+          नमस्ते! <strong>शिक्षा मनोविज्ञान : बाल विकास, अवस्थाएँ एवं चलन कौशल</strong> के इस <strong>50 प्रश्नों वाले महा-अभ्यास क्विज़</strong> में आपका स्वागत है।
+        </p>
+        <ul class="mt-2 space-y-1 text-xs sm:text-sm text-slate-600 dark:text-slate-300 list-disc list-inside">
+          <li>प्रत्येक प्रश्न के विकल्प पर क्लिक करते ही <strong>तुरंत सही/गलत की पुष्टि, टेलीग्राम पोल प्रतिशत</strong> और <strong>💡 व्याख्या</strong> दिखेगी।</li>
+          <li>अंकन नियम: सही उत्तर पर <strong>+1 अंक</strong> तथा गलत उत्तर पर <strong>1/3 (-0.33) नेगेटिव मार्किंग</strong> लागू है।</li>
+          <li>अंत में <strong>"अंतिम परिणाम व गलतियों का विश्लेषण देखें"</strong> पर क्लिक करके अपनी सभी गलतियाँ विस्तार से जाँचें।</li>
+        </ul>
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <button type="button" onclick="scrollToNextUnanswered()"
+            class="px-3.5 py-1.5 rounded-xl bg-[#2AABEE] hover:bg-[#229ED9] text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+            👇 अगले अनुत्तरित प्रश्न पर जाएँ
+          </button>
+          <button type="button" onclick="showFinalResult()"
+            class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+            📊 अभी परिणाम व गलतियाँ देखें
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- प्रश्न नेविगेटर (1 से 50 त्वरित नेविगेशन) -->
+    <div class="bg-white/95 dark:bg-[#17212B]/95 rounded-2xl p-3.5 shadow-sm border border-slate-200/70 dark:border-slate-800">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+        <span class="text-xs font-extrabold text-slate-700 dark:text-slate-200">प्रश्न नेविगेटर (1 से 50 तक सीधे किसी भी प्रश्न पर जाएँ):</span>
+        <span class="text-[11px] font-medium text-slate-500 dark:text-slate-400">🟢 सही | 🔴 गलत | ⚪ अनुत्तरित</span>
+      </div>
+      <div id="question-nav-grid" class="grid grid-cols-10 gap-1.5"></div>
+    </div>
+
+    <!-- सभी 50 टेलीग्राम पोल कार्ड्स -->
+    <div id="quiz-feed" class="space-y-4"></div>
+
+    <!-- निचला सबमिट व परिणाम कार्ड -->
+    <div class="bg-white dark:bg-[#17212B] rounded-2xl p-5 sm:p-6 shadow-md border border-slate-200/80 dark:border-slate-800 text-center space-y-3">
+      <h2 class="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+        क्या आपने सभी 50 प्रश्न हल कर लिए हैं? अपना अंतिम स्कोरकार्ड और गलतियों का विश्लेषण देखें!
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+        1/3 नेगेटिव मार्किंग के साथ सटीक शुद्ध स्कोर, प्रतिशत, ग्रेड और प्रत्येक गलत प्रश्न का संपूर्ण समाधान देखें।
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+        <button type="button" onclick="showFinalResult()"
+          class="px-6 py-3 rounded-2xl bg-gradient-to-r from-[#229ED9] to-[#2AABEE] hover:brightness-105 active:scale-95 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-sky-500/25 transition cursor-pointer">
+          🏆 अंतिम परिणाम व गलतियों का विश्लेषण देखें
+        </button>
+        <button type="button" onclick="restartQuiz()"
+          class="px-5 py-3 rounded-2xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-sm sm:text-base transition cursor-pointer">
+          🔄 क्विज़ पुनः शुरू करें
+        </button>
+      </div>
+    </div>
+
+    <!-- अंतिम परिणाम एवं गलतियों का विश्लेषण डैशबोर्ड -->
+    <section id="final-result-section" class="hidden space-y-5 animate-pop-in scroll-mt-40">
+      <!-- मुख्य स्कोरकार्ड -->
+      <div class="bg-white dark:bg-[#17212B] rounded-3xl p-5 sm:p-7 shadow-xl border-2 border-[#2AABEE]/40">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200 dark:border-slate-800">
+          <div>
+            <span class="inline-block px-3 py-0.5 rounded-full bg-sky-500/15 text-[#229ED9] dark:text-[#2AABEE] text-xs font-bold mb-1">
+              REET / CTET परीक्षा मूल्यांकन रिपोर्ट (50 प्रश्न)
+            </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+              आपका अंतिम परीक्षा परिणाम
+            </h2>
+          </div>
+          <div id="result-badge" class="px-4 py-1.5 rounded-2xl font-bold text-xs sm:text-sm bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">
+            मूल्यांकन पूर्ण
+          </div>
+        </div>
+
+        <!-- 6 मेट्रिक्स ग्रिड -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 my-5">
+          <div class="bg-sky-500/10 dark:bg-sky-500/20 rounded-2xl p-3 text-center border border-sky-400/30">
+            <div class="text-[11px] font-bold text-sky-700 dark:text-sky-300">शुद्ध स्कोर</div>
+            <div id="res-final-score" class="text-2xl font-extrabold text-[#229ED9] dark:text-[#2AABEE] mt-1">0.00</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">50 अंकों में से</div>
+          </div>
+          <div class="bg-slate-100 dark:bg-slate-800/80 rounded-2xl p-3 text-center">
+            <div class="text-[11px] font-bold text-slate-600 dark:text-slate-300">कुल हल किए</div>
+            <div id="res-attempted" class="text-2xl font-extrabold text-slate-800 dark:text-white mt-1">0</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">50 प्रश्नों में से</div>
+          </div>
+          <div class="bg-emerald-500/10 dark:bg-emerald-500/20 rounded-2xl p-3 text-center">
+            <div class="text-[11px] font-bold text-emerald-700 dark:text-emerald-300">सही उत्तर (+1)</div>
+            <div id="res-correct" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">0</div>
+            <div id="res-positive-marks" class="text-[11px] text-emerald-700/80 dark:text-emerald-300/80">+0.00 अंक</div>
+          </div>
+          <div class="bg-rose-500/10 dark:bg-rose-500/20 rounded-2xl p-3 text-center">
+            <div class="text-[11px] font-bold text-rose-700 dark:text-rose-300">गलत उत्तर (-1/3)</div>
+            <div id="res-wrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400 mt-1">0</div>
+            <div id="res-negative-marks" class="text-[11px] text-rose-700/80 dark:text-rose-300/80">-0.00 अंक</div>
+          </div>
+          <div class="bg-amber-500/10 dark:bg-amber-500/20 rounded-2xl p-3 text-center">
+            <div class="text-[11px] font-bold text-amber-700 dark:text-amber-300">अनुत्तरित (0)</div>
+            <div id="res-skipped" class="text-2xl font-extrabold text-amber-600 dark:text-amber-400 mt-1">50</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400">0.00 अंक</div>
+          </div>
+          <div class="bg-purple-500/10 dark:bg-purple-500/20 rounded-2xl p-3 text-center">
+            <div class="text-[11px] font-bold text-purple-700 dark:text-purple-300">प्रतिशत एवं सटीकता</div>
+            <div id="res-percentage" class="text-2xl font-extrabold text-purple-600 dark:text-purple-400 mt-1">0%</div>
+            <div id="res-accuracy" class="text-[11px] text-slate-500 dark:text-slate-400">सटीकता: 0%</div>
+          </div>
+        </div>
+
+        <!-- प्रदर्शन ग्रेड व सुझाव संदेश -->
+        <div id="res-feedback-banner" class="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800/80 text-sm sm:text-base font-medium text-slate-800 dark:text-slate-200 mb-4 leading-relaxed"></div>
+
+        <!-- परिणाम साझा करें एवं पुनः प्रयास बटन -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <button type="button" onclick="copyResultSummary()"
+            class="px-4 py-2.5 rounded-xl bg-[#2AABEE] hover:bg-[#229ED9] text-white text-xs sm:text-sm font-bold shadow transition cursor-pointer">
+            📤 टेलीग्राम पर शेयर करने हेतु परिणाम कॉपी करें
+          </button>
+          <button type="button" onclick="restartQuiz()"
+            class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs sm:text-sm font-bold transition cursor-pointer">
+            🔄 फिर से टेस्ट दें
+          </button>
+        </div>
+      </div>
+
+      <!-- गलतियों का विस्तृत विश्लेषण सेक्शन -->
+      <div class="bg-white dark:bg-[#17212B] rounded-3xl p-5 sm:p-6 shadow-lg border border-slate-200/80 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white">
+              🔍 गलतियों का विस्तृत विश्लेषण (Mistake Analysis)
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              नीचे फ़िल्टर चुनकर अपनी गलतियाँ, आपका चुना गया उत्तर, सही उत्तर और कारण देखें।
+            </p>
+          </div>
+          <!-- फ़िल्टर टैब्स -->
+          <div class="flex flex-wrap gap-1.5" id="review-filter-btns">
+            <button type="button" data-filter="wrong" onclick="setReviewFilter('wrong')"
+              class="filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-[#2AABEE] text-white cursor-pointer transition">
+              ❌ केवल गलतियाँ
+            </button>
+            <button type="button" data-filter="all" onclick="setReviewFilter('all')"
+              class="filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 cursor-pointer transition">
+              📋 सभी 50 प्रश्न
+            </button>
+            <button type="button" data-filter="correct" onclick="setReviewFilter('correct')"
+              class="filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 cursor-pointer transition">
+              ✅ सही उत्तर
+            </button>
+            <button type="button" data-filter="skipped" onclick="setReviewFilter('skipped')"
+              class="filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 cursor-pointer transition">
+              ⏭️ अनुत्तरित
+            </button>
+          </div>
+        </div>
+
+        <div id="review-list" class="space-y-3.5"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- फ़ुटर: Instagram (@bhombhati9) व Telegram (@bhombhati) लिंक्स एवं त्वरित कॉपी बटन -->
+  <footer class="mt-10 bg-white dark:bg-[#17212B] border-t border-slate-200 dark:border-slate-800 py-7 px-4">
+    <div class="max-w-4xl mx-auto flex flex-col items-center text-center space-y-4">
+      <div class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-full bg-[#2AABEE] text-white font-extrabold text-sm flex items-center justify-center">मनो</span>
+        <span class="font-extrabold text-slate-800 dark:text-white text-sm sm:text-base">
+          शिक्षा मनोविज्ञान : बाल विकास, अवस्थाएँ एवं चलन कौशल (REET / CTET)
+        </span>
+      </div>
+
+      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-xl">
+        REET, CTET एवं शिक्षा मनोविज्ञान के दैनिक लाइव क्विज़ और हस्तलिखित नोट्स के लिए हमारे आधिकारिक Instagram और Telegram से जुड़ें:
+      </p>
+
+      <!-- फ़ुटर सोशल मीडिया कार्ड्स -->
+      <div class="flex flex-wrap items-center justify-center gap-3 w-full">
+        <!-- Instagram -->
+        <div class="flex items-center justify-between gap-2 bg-gradient-to-r from-pink-500/10 via-purple-500/10 to-amber-500/10 dark:from-pink-500/20 dark:to-amber-500/20 border border-pink-300 dark:border-pink-500/40 rounded-2xl px-3.5 py-2 shadow-sm">
+          <a href="https://instagram.com/bhombhati9" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-2 text-xs sm:text-sm font-bold text-pink-700 dark:text-pink-300 hover:underline">
+            <svg class="w-5 h-5 text-pink-600 dark:text-pink-400 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+            </svg>
+            <span>Instagram: @bhombhati9</span>
+          </a>
+          <button type="button" onclick="copySocialLink('https://instagram.com/bhombhati9', 'Instagram (@bhombhati9)')"
+            class="px-3 py-1 rounded-xl bg-pink-600 hover:bg-pink-700 active:scale-95 text-white text-xs font-bold shadow transition cursor-pointer">
+            📋 कॉपी
+          </button>
+        </div>
+
+        <!-- Telegram -->
+        <div class="flex items-center justify-between gap-2 bg-sky-500/10 dark:bg-sky-500/20 border border-sky-300 dark:border-sky-500/40 rounded-2xl px-3.5 py-2 shadow-sm">
+          <a href="https://t.me/bhombhati" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-2 text-xs sm:text-sm font-bold text-sky-700 dark:text-sky-300 hover:underline">
+            <svg class="w-5 h-5 text-[#2AABEE] shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Telegram: @bhombhati</span>
+          </a>
+          <button type="button" onclick="copySocialLink('https://t.me/bhombhati', 'Telegram (@bhombhati)')"
+            class="px-3 py-1 rounded-xl bg-[#2AABEE] hover:bg-[#229ED9] active:scale-95 text-white text-xs font-bold shadow transition cursor-pointer">
+            📋 कॉपी
+          </button>
+        </div>
+      </div>
+
+      <div class="text-[11px] text-slate-400 dark:text-slate-500 pt-1">
+        अंकन प्रणाली: कुल 50 प्रश्न | प्रत्येक सही उत्तर +1 अंक | प्रत्येक गलत उत्तर -1/3 (-0.33) अंक
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1. सभी 50 REET / CTET स्तर के प्रश्न (तीनों अध्ययन पृष्ठों पर आधारित)
+    // =========================================================================
+    const quizQuestions = [
+      // --- पृष्ठ 1: अभिवृद्धि एवं विकास की संकल्पना व अंतर (प्रश्न 1 से 8) ---
+      {
+        id: 1,
+        topic: "वृद्धि और विकास की संकल्पना",
+        question: "'अभिवृद्धि' (Growth) से क्या अभिप्राय है?",
+        options: [
+          "गर्भ से मृत्यु तक चलने वाले सभी गुणात्मक एवं नैतिक परिवर्तन",
+          "मानव के जीवनकाल में एक निश्चित समय तक होने वाले भौतिक/दैहिक/शारीरिक परिवर्तनों (बढ़ोतरी) से, जिन्हें मापा जा सके",
+          "केवल संवेगात्मक और सामाजिक परिपक्वता में वृद्धि",
+          "जीवनपर्यन्त चलने वाली सीखने की प्रक्रिया"
+        ],
+        correctIndex: 1,
+        pollStats: [12, 74, 8, 6],
+        explanation: "अभिवृद्धि से अभिप्राय मानव के जीवनकाल में एक निश्चित समय तक होने वाले भौतिक/दैहिक/शारीरिक परिवर्तनों (बढ़ोतरी) से है, जिन्हें मापा जा सकता है (जैसे शरीर की लम्बाई व वजन)।"
+      },
+      {
+        id: 2,
+        topic: "वृद्धि और विकास की संकल्पना",
+        question: "'विकास' (Development) के अंतर्गत किस प्रकार के परिवर्तन सम्मिलित होते हैं?",
+        options: [
+          "केवल शारीरिक ऊँचाई और भार की बढ़ोतरी",
+          "गर्भ से मृत्यु तक होने वाले सभी पक्षों (शारीरिक, मानसिक, सामाजिक आदि) के मात्रात्मक तथा गुणात्मक परिवर्तन (वृद्धि एवं ह्रास)",
+          "केवल शैशवावस्था से किशोरावस्था तक होने वाले परिवर्तन",
+          "केवल अवलोकन योग्य एवं प्रत्यक्ष मापनीय परिवर्तन"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 78, 7, 6],
+        explanation: "विकास से अभिप्राय व्यक्ति के सम्पूर्ण जीवनकाल में गर्भ से मृत्यु तक होने वाले सभी पक्षों के सभी प्रकार के परिवर्तनों (वृद्धि एवं ह्रास) से है, जो कि मात्रात्मक भी हो सकते हैं और गुणात्मक भी।"
+      },
+      {
+        id: 3,
+        topic: "अभिवृद्धि एवं विकास में अंतर",
+        question: "अभिवृद्धि और विकास के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+        options: [
+          "विकास, अभिवृद्धि का एक छोटा अंग है।",
+          "अभिवृद्धि, विकास का अंग है तथा विकास परिवर्तनों को सम्पूर्णता में संबोधित करता है।",
+          "अभिवृद्धि और विकास दोनों एक ही समय पर समाप्त हो जाते हैं।",
+          "विकास केवल अभिवृद्धि होने पर ही संभव है।"
+        ],
+        correctIndex: 1,
+        pollStats: [10, 76, 8, 6],
+        explanation: "अभिवृद्धि विकास का एक अंग है, जबकि विकास परिवर्तनों को सम्पूर्णता में संबोधित करता है अर्थात् यह वृद्धि से अधिक व्यापक है।"
+      },
+      {
+        id: 4,
+        topic: "अभिवृद्धि एवं विकास में अंतर",
+        question: "\"सार्थक वृद्धि के अभाव में भी क्या संभव है?\"",
+        options: [
+          "केवल शारीरिक लम्बाई में बढ़ोतरी",
+          "विकास (Development), क्योंकि यह जीवनपर्यन्त चलने वाली क्रमिक एवं प्रगतिशील श्रृंखला है",
+          "केवल भार में वृद्धि",
+          "कुछ भी संभव नहीं है"
+        ],
+        correctIndex: 1,
+        pollStats: [11, 75, 7, 7],
+        explanation: "अभिवृद्धि जीवनकाल में एक निश्चित समय तक ही होती है, परंतु विकास जीवनपर्यन्त चलने वाली क्रमिक एवं प्रगतिशील श्रृंखला है जो कि सार्थक वृद्धि के अभाव में भी संभव है।"
+      },
+      {
+        id: 5,
+        topic: "अभिवृद्धि एवं विकास में अंतर",
+        question: "मापन योग्यता (Measurability) की दृष्टि से अभिवृद्धि और विकास में क्या अंतर है?",
+        options: [
+          "दोनों पूर्णतः मापन योग्य हैं।",
+          "अभिवृद्धि अवलोकन योग्य और मापन योग्य है, जबकि विकास में गुणात्मक परिवर्तन भी सम्मिलित हैं जो पूर्णतः अवलोकन योग्य या मापन योग्य नहीं हैं।",
+          "विकास पूर्णतः मापन योग्य है, जबकि अभिवृद्धि नहीं।",
+          "दोनों में से किसी का भी अवलोकन नहीं किया जा सकता।"
+        ],
+        correctIndex: 1,
+        pollStats: [8, 80, 6, 6],
+        explanation: "शारीरिक परिवर्तन या अभिवृद्धि प्रत्यक्ष रूप से अवलोकन योग्य और मापन योग्य है (जैसे सेमी या किग्रा में), किंतु विकास में गुणात्मक परिवर्तन भी शामिल हैं जो पूर्णतः मापन योग्य नहीं हैं।"
+      },
+      {
+        id: 6,
+        topic: "अभिवृद्धि एवं विकास में अंतर",
+        question: "विकास कब प्रारंभ होता है?",
+        options: [
+          "जन्म के तुरंत बाद",
+          "अभिवृद्धि से पूर्व गर्भाधान (Conception) से ही प्रारंभ हो जाता है",
+          "पूर्व बाल्यावस्था (2 वर्ष) से",
+          "विद्यालय जाने की आयु से"
+        ],
+        correctIndex: 1,
+        pollStats: [14, 77, 5, 4],
+        explanation: "विकास अभिवृद्धि से पूर्व गर्भाधान से ही प्रारंभ हो जाता है, जिसमें समस्त गुणात्मक व मात्रात्मक परिवर्तन सम्मिलित होते हैं।"
+      },
+
+      // --- पृष्ठ 1: विकास के 19 सिद्धांत व अवस्थाएँ (प्रश्न 7 से 20) ---
+      {
+        id: 7,
+        topic: "विकास के सिद्धांत",
+        question: "\"विकास एक सतत व निरंतर प्रक्रिया है, किंतु इसकी गति सदैव एक समान नहीं रहती।\" इस कथन का क्या अर्थ है?",
+        options: [
+          "विकास रुक-रुक कर होता है।",
+          "विकास की गति विभिन्न अवस्थाओं में कम या ज्यादा हो सकती है (Continuous Process)।",
+          "विकास केवल शैशवावस्था में होता है।",
+          "विकास की गति सभी बालकों में बिल्कुल बराबर होती है।"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 79, 6, 6],
+        explanation: "विकास एक सतत व निरंतर प्रक्रिया (Continuous Process) है जो जन्म से मृत्यु तक चलती है, हालांकि इसकी गति कभी तीव्र तो कभी मंद (कम या ज्यादा) हो सकती है।"
+      },
+      {
+        id: 8,
+        topic: "विकास के सिद्धांत",
+        question: "\"विकास व्यक्तिगत प्रक्रिया है और इसमें व्यक्तिगत भिन्नता दृष्टिगत होती है (Individual Differences)।\" इसका शैक्षिक निहितार्थ क्या है?",
+        options: [
+          "सभी बच्चों को एक ही गति से सिखाया जाना चाहिए।",
+          "प्रत्येक बालक की विकास दर व क्षमता अलग होती है, अतः शिक्षण में व्यक्तिगत भिन्नताओं का ध्यान रखना चाहिए।",
+          "केवल प्रतिभाशाली बच्चों पर ध्यान देना चाहिए।",
+          "विकास पर वातावरण का कोई प्रभाव नहीं पड़ता।"
+        ],
+        correctIndex: 1,
+        pollStats: [7, 82, 5, 6],
+        explanation: "प्रत्येक व्यक्ति में विकास की दर और स्वरूप भिन्न होता है, इसलिए शिक्षक को बालकों की व्यक्तिगत भिन्नताओं के अनुरूप शिक्षण करना चाहिए।"
+      },
+      {
+        id: 9,
+        topic: "विकास के सिद्धांत",
+        question: "\"विकास एक सुव्यवस्थित क्रम में होता है अर्थात् एक व्यवस्थित श्रृंखला का अनुगामी है।\" यह किस सिद्धांत को दर्शाता है?",
+        options: [
+          "सुव्यवस्थित एवं प्रगतिशील क्रम का सिद्धांत (Orderly & Progressive)",
+          "वर्तुलाकार विकास का सिद्धांत",
+          "व्यक्तिगत भिन्नता का सिद्धांत",
+          "अवस्था जोखिम सिद्धांत"
+        ],
+        correctIndex: 0,
+        pollStats: [76, 10, 8, 6],
+        explanation: "विकास एक सुव्यवस्थित क्रम में (Orderly & Progressive) होता है—जैसे बालक पहले बैठना, फिर घुटनों के बल चलना, फिर खड़ा होना और अंत में दौड़ना सीखता है।"
+      },
+      {
+        id: 10,
+        topic: "विकास के सिद्धांत",
+        question: "विकास किसकी अंतःक्रिया (Interaction) का परिणाम है?",
+        options: [
+          "केवल वंशानुक्रम का",
+          "केवल वातावरण का",
+          "वातावरण व वंशानुक्रम की अंतःक्रिया का परिणाम",
+          "केवल आर्थिक स्थिति का"
+        ],
+        correctIndex: 2,
+        pollStats: [6, 7, 81, 6],
+        explanation: "बालक का विकास वातावरण (Environment) व वंशानुक्रम (Heredity) की परस्पर अंतःक्रिया का परिणाम होता है।"
+      },
+      {
+        id: 11,
+        topic: "विकास के सिद्धांत",
+        question: "विकास के विभिन्न पक्ष/आयाम (शारीरिक, मानसिक, संवेगात्मक, सामाजिक) आपस में किस प्रकार जुड़े होते हैं?",
+        options: [
+          "पूर्णतः स्वतंत्र रूप से",
+          "अंतर्संबंधित एवं अंतर्निर्भर (Interrelated & Interdependent) होते हैं",
+          "एक-दूसरे के विरोधी होते हैं",
+          "केवल किशोरावस्था में जुड़ते हैं"
+        ],
+        correctIndex: 1,
+        pollStats: [8, 79, 7, 6],
+        explanation: "विकास के विभिन्न पक्ष/आयाम परस्पर अंतर्संबंधित एवं अंतर्निर्भर (Interrelated & Interdependent) होते हैं; एक पक्ष का विकास दूसरे पक्ष को प्रभावित करता है।"
+      },
+      {
+        id: 12,
+        topic: "विकास के सिद्धांत",
+        question: "\"विकास संचयी (Cumulative) होता है\" — इस सिद्धांत का क्या तात्पर्य है?",
+        options: [
+          "नए अनुभव और व्यवहार पूर्व अर्जित अनुभवों व कौशलों पर जुड़ते हुए संचित होते जाते हैं।",
+          "पिछले अनुभव पूरी तरह नष्ट हो जाते हैं।",
+          "विकास केवल एक दिशा में घटता है।",
+          "विकास का संचय नहीं हो सकता।"
+        ],
+        correctIndex: 0,
+        pollStats: [75, 11, 8, 6],
+        explanation: "विकास संचयी (Cumulative) होता है, अर्थात् बालक के पूर्व अनुभव, कौशल और व्यवहार निरंतर जुड़ते हुए आगे के विकास का आधार बनते हैं।"
+      },
+      {
+        id: 13,
+        topic: "विकास के सिद्धांत",
+        question: "'समान प्रतिमान का सिद्धांत' (Uniform Pattern) क्या स्पष्ट करता है?",
+        options: [
+          "सभी बच्चों की बुद्धि लब्धि समान होती है।",
+          "संपूर्ण मानव जाति में विकास का प्रतिमान (क्रम/पैटर्न) एक समान होता है, चाहे वे किसी भी देश या संस्कृति के हों।",
+          "सभी बच्चों का वजन बराबर बढ़ता है।",
+          "बालक और बालिकाओं की विकास दर समान होती है।"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 77, 7, 7],
+        explanation: "समान प्रतिमान (Uniform Pattern) के अनुसार विश्व के सभी बालकों में विकास एक निश्चित और समान पैटर्न का अनुसरण करता है।"
+      },
+      {
+        id: 14,
+        topic: "विकास के सिद्धांत",
+        question: "नोट्स के अनुसार विकास किसका गुणनफल है?",
+        options: [
+          "परिपक्वता एवं अधिगम का गुणनफल (Maturation × Learning)",
+          "आयु और ऊँचाई का गुणनफल",
+          "पोषण और खेल का योग",
+          "केवल अभ्यास का परिणाम"
+        ],
+        correctIndex: 0,
+        pollStats: [82, 8, 5, 5],
+        explanation: "विकास में परिपक्वता (Maturation) एवं अधिगम (Learning) की महत्वपूर्ण भूमिका होती है। यह परिपक्वता एवं अधिगम का गुणनफल है।"
+      },
+      {
+        id: 15,
+        topic: "विकास के सिद्धांत",
+        question: "'एकीकरण के सिद्धांत' (Integration) के अनुसार बालक अपनी क्रियाओं पर नियंत्रण कैसे सीखता है?",
+        options: [
+          "पहले उंगलियाँ चलाना, फिर कलाई और अंत में पूरा हाथ हिलाना",
+          "पहले अपने संपूर्ण अंग को, फिर अंग के भागों को चलाना सीखता है और इसके बाद उन भागों में एकीकरण करना सीखता है",
+          "बिना किसी क्रम के सभी अंग एक साथ चलाना",
+          "केवल सूक्ष्म मांसपेशियों का उपयोग करना"
+        ],
+        correctIndex: 1,
+        pollStats: [12, 76, 7, 5],
+        explanation: "एकीकरण के सिद्धांत (Integration) के अनुसार बालक पहले अपने संपूर्ण अंग को (जैसे पूरा हाथ), फिर अंग के भागों (कलाई, उंगलियाँ) को चलाना सीखता है और बाद में उनमें समन्वय/एकीकरण करता है।"
+      },
+      {
+        id: 16,
+        topic: "विकास के सिद्धांत",
+        question: "विकास के निम्नलिखित सिद्धांतों में से कौन-सा युग्म सही सुमेलित है?",
+        options: [
+          "आपादीय/शीर्षपदमुख (Cephalocaudal) — भीतर से बाहर की ओर",
+          "समीप-दूराभिमुख (Proximodistal) — सिर से पांव की ओर",
+          "वर्तुलाकार विकास (Spiral in Nature) — विकास लंबवत न होकर वर्तुलाकार होता है",
+          "पूर्वानुमेय विकास (Predictable) — विकास की भविष्यवाणी नहीं की जा सकती"
+        ],
+        correctIndex: 2,
+        pollStats: [10, 11, 73, 6],
+        explanation: "विकास लंबवत (सीधा) न होकर वर्तुलाकार (Spiral in Nature) होता है। Cephalocaudal 'सिर से पांव' तथा Proximodistal 'भीतर से बाहर' की ओर होता है।"
+      },
+      {
+        id: 17,
+        topic: "विकास के सिद्धांत",
+        question: "'सामान्य से विशिष्ट की ओर' तथा 'पूर्वानुमेय' (Predictable in Nature) सिद्धांतों के बारे में क्या सत्य है?",
+        options: [
+          "बालक पहले विशिष्ट क्रियाएँ करता है फिर सामान्य प्रतिक्रियाएँ।",
+          "विकास सामान्य से विशिष्ट की ओर अग्रसर होता है तथा इसकी भविष्यवाणी की जा सकती है।",
+          "बालक एवं बालिकाओं में विकास की दर सदैव समान रहती है।",
+          "विकास पर सांस्कृतिक व ऐतिहासिक परिवर्तनों का कोई प्रभाव नहीं पड़ता।"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 78, 7, 6],
+        explanation: "विकास सदैव सामान्य से विशिष्ट की ओर बढ़ता है, पूर्वानुमेय (Predictable) होता है, बालक-बालिकाओं की दर में भिन्नता होती है तथा यह सांस्कृतिक, भौगोलिक एवं ऐतिहासिक परिवर्तनों से प्रभावित होता है।"
+      },
+      {
+        id: 18,
+        topic: "विकास की अवस्थाएँ",
+        question: "दिए गए नोट्स के अनुसार विकास की चार अवस्थाओं का सही आयु-वर्ग कौन-सा है?",
+        options: [
+          "शैशवावस्था (0–2 वर्ष), पूर्व बाल्यावस्था (2–6 वर्ष), उत्तर बाल्यावस्था (6–12 वर्ष), किशोरावस्था (12–18 वर्ष)",
+          "शैशवावस्था (0–5 वर्ष), बाल्यावस्था (5–12 वर्ष), किशोरावस्था (12–21 वर्ष)",
+          "शैशवावस्था (0–3 वर्ष), पूर्व बाल्यावस्था (3–7 वर्ष), उत्तर बाल्यावस्था (7–13 वर्ष), किशोरावस्था (13–19 वर्ष)",
+          "शैशवावस्था (0–1 वर्ष), पूर्व बाल्यावस्था (1–5 वर्ष), उत्तर बाल्यावस्था (5–11 वर्ष), किशोरावस्था (11–18 वर्ष)"
+        ],
+        correctIndex: 0,
+        pollStats: [80, 8, 7, 5],
+        explanation: "अध्ययन नोट्स के अनुसार विकास की 4 अवस्थाएँ हैं: 1. शैशवावस्था (0 से 2 वर्ष), 2. पूर्व बाल्यावस्था (2 से 6 वर्ष), 3. उत्तर बाल्यावस्था (6 से 12 वर्ष), 4. किशोरावस्था (12 से 18 वर्ष)।"
+      },
+
+      // --- पृष्ठ 2: शैशवावस्था की 9 विशेषताएँ (प्रश्न 19 से 23) ---
+      {
+        id: 19,
+        topic: "शैशवावस्था की विशेषताएँ",
+        question: "शैशवावस्था (Infancy) की सामान्य विशेषताओं में निम्नलिखित में से कौन-सी विशेषता सम्मिलित है?",
+        options: [
+          "शारीरिक विकास, मानसिक क्रियाओं तथा सीखने की प्रक्रिया में तीव्रता",
+          "पूर्ण आत्मनिर्भरता और परिपक्वता",
+          "उच्च नैतिक भावना का विकास",
+          "व्यवस्था के प्रति विद्रोह की भावना"
+        ],
+        correctIndex: 0,
+        pollStats: [79, 7, 8, 6],
+        explanation: "शैशवावस्था में शारीरिक विकास, मानसिक क्रियाओं तथा सीखने की प्रक्रिया में अत्यधिक तीव्रता होती है, जबकि शिशु दूसरों पर निर्भर और अपरिपक्व होता है।"
+      },
+      {
+        id: 20,
+        topic: "शैशवावस्था की विशेषताएँ",
+        question: "शैशवावस्था में नैतिकता एवं सामाजिकता की स्थिति कैसी होती है?",
+        options: [
+          "बालक अत्यधिक परोपकारी और सामाजिक होता है।",
+          "नैतिक भावना का अभाव होता है तथा बालक न तो सामाजिक होता है और न ही असामाजिक (गैर-सामाजिक)।",
+          "बालक टोली के नियमों का कठोरता से पालन करता है।",
+          "बालक में सहयोग और सद्भावना चरम पर होती है।"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 77, 8, 6],
+        explanation: "शैशवावस्था में नैतिक भावना का अभाव (Lack of Morality) होता है तथा बालक न तो सामाजिक होता है और न ही असामाजिक अर्थात् गैर-सामाजिक (Lack of Sociality) होता है।"
+      },
+      {
+        id: 21,
+        topic: "शैशवावस्था की विशेषताएँ",
+        question: "शैशवावस्था में बालक का व्यवहार मुख्यतः किस प्रकार का होता है?",
+        options: [
+          "स्वार्थी एवं आत्मकेन्द्रित व्यवहार तथा मूल प्रवृत्त्यात्मक व्यवहार (Basic Instinct)",
+          "समवयस्क समूह के आदर्शों से प्रेरित व्यवहार",
+          "नायक पूजा से प्रेरित व्यवहार",
+          "परोपकारी एवं निस्वार्थ व्यवहार"
+        ],
+        correctIndex: 0,
+        pollStats: [76, 9, 8, 7],
+        explanation: "शैशवावस्था में शिशु का व्यवहार स्वार्थी एवं आत्मकेन्द्रित होता है और वह भूख, प्यास, रोना आदि मूल प्रवृत्त्यात्मक व्यवहार (Basic Instinct) पर आधारित क्रियाएँ करता है।"
+      },
+      {
+        id: 22,
+        topic: "शैशवावस्था की विशेषताएँ",
+        question: "किस आयु तक बालक में लगभग सभी संवेगों (Emotions) का विकास हो जाता है?",
+        options: [
+          "दो वर्ष की आयु तक",
+          "छह वर्ष की आयु तक",
+          "बारह वर्ष की आयु तक",
+          "अठारह वर्ष की आयु तक"
+        ],
+        correctIndex: 0,
+        pollStats: [75, 12, 8, 5],
+        explanation: "नोट्स के अनुसार दो वर्ष की आयु तक बालक में लगभग सभी संवेगों (भय, क्रोध, प्रेम, ईर्ष्या, हर्ष आदि) का विकास हो जाता है।"
+      },
+      {
+        id: 23,
+        topic: "शैशवावस्था की विशेषताएँ",
+        question: "किस मनोवैज्ञानिक ने शैशवावस्था को \"सीखने का आदर्शकाल\" (Ideal Period of Learning) कहा है?",
+        options: [
+          "रॉस (Ross)",
+          "वैलेन्टाइन (Valentine)",
+          "एरिक एरिक्सन (Erik Erikson)",
+          "स्टेनले हॉल (Stanley Hall)"
+        ],
+        correctIndex: 1,
+        pollStats: [12, 78, 5, 5],
+        explanation: "वैलेन्टाइन के अनुसार शैशवावस्था 'सीखने का आदर्शकाल' है। साथ ही इस अवस्था में काम प्रवृत्ति की तीव्रता (Sexual Instinct) भी देखी जाती है।"
+      },
+
+      // --- पृष्ठ 2: पूर्व बाल्यावस्था की 8 विशेषताएँ (प्रश्न 24 से 28) ---
+      {
+        id: 24,
+        topic: "पूर्व बाल्यावस्था की विशेषताएँ",
+        question: "पूर्व बाल्यावस्था (2–6 वर्ष) को किन उपनामों से जाना जाता है?",
+        options: [
+          "खिलौनों की आयु (Toy Age), टोली पूर्व अवस्था (Pre Gang Age), विद्यालय पूर्व अवस्था (Pre School Age)",
+          "टोली/दल अवस्था (Gang Age), गंदी अवस्था (Dirty Age), विद्यालयी अवस्था (School Age)",
+          "संघर्ष व तूफान की अवस्था, नायक पूजा की अवस्था",
+          "मिथ्या परिपक्वता की अवस्था"
+        ],
+        correctIndex: 0,
+        pollStats: [80, 10, 5, 5],
+        explanation: "पूर्व बाल्यावस्था को खिलौनों की आयु (Toy Age), टोली पूर्व अवस्था (Pre Gang Age) तथा विद्यालय पूर्व अवस्था (Pre School Age) कहा जाता है।"
+      },
+      {
+        id: 25,
+        topic: "पूर्व बाल्यावस्था की विशेषताएँ",
+        question: "पूर्व बाल्यावस्था को माता-पिता के दृष्टिकोण से तथा अध्यापकों के दृष्टिकोण से क्रमशः क्या कहा गया है?",
+        options: [
+          "माता-पिता के लिए तैयारी अवस्था; अध्यापकों के लिए समस्या अवस्था",
+          "माता-पिता के लिए समस्या अवस्था (Problematic Age); अध्यापकों के लिए तैयारी अवस्था (Preparation Age)",
+          "दोनों के लिए उत्पाती अवस्था",
+          "दोनों के लिए नाजुक अवस्था"
+        ],
+        correctIndex: 1,
+        pollStats: [13, 76, 6, 5],
+        explanation: "पूर्व बाल्यावस्था माता-पिता के लिए 'समस्या अवस्था' (Problematic Age) होती है (क्योंकि बच्चा जिद्दी व प्रश्न पूछने वाला होता है) और अध्यापकों के लिए औपचारिक शिक्षा की 'तैयारी अवस्था' (Preparation Age) होती है।"
+      },
+      {
+        id: 26,
+        topic: "पूर्व बाल्यावस्था की विशेषताएँ",
+        question: "कुछ मनोवैज्ञानिक पूर्व बाल्यावस्था को 'अन्वेषणात्मक आयु' (Exploratory Age) क्यों मानते हैं?",
+        options: [
+          "क्योंकि बच्चा निरुद्देश्य घूमता और डाक टिकट संग्रह करता है।",
+          "क्योंकि इस अवस्था में बालक \"क्या, क्यूँ, कब, कैसे\" जैसे प्रश्न करता है और उसमें उत्सुकता/जिज्ञासा (Curiosity) अधिक होती है।",
+          "क्योंकि वह समूह का नेता बन जाता है।",
+          "क्योंकि वह अमूर्त चिंतन करने लगता है।"
+        ],
+        correctIndex: 1,
+        pollStats: [11, 79, 5, 5],
+        explanation: "पूर्व बाल्यावस्था में बालक 'क्या, क्यूँ, कब, कैसे' जैसे प्रश्न पूछता है और उसमें उत्सुकता/जिज्ञासा (Curiosity) अत्यधिक होती है, इसलिए मनोवैज्ञानिक इसे अन्वेषणात्मक आयु (Exploratory Age) मानते हैं।"
+      },
+      {
+        id: 27,
+        topic: "पूर्व बाल्यावस्था की विशेषताएँ",
+        question: "पूर्व बाल्यावस्था में बालक किस विधि से सर्वाधिक सीखता है?",
+        options: [
+          "व्याख्यान विधि से",
+          "अनुकरण करते हुए सीखता है (Imitation)",
+          "तार्किक निगमन विधि से",
+          "स्वाध्याय से"
+        ],
+        correctIndex: 1,
+        pollStats: [6, 82, 7, 5],
+        explanation: "पूर्व बाल्यावस्था में बालक अपने बड़ों व आस-पास के लोगों का अनुकरण करते हुए (Imitation) सीखता है।"
+      },
+      {
+        id: 28,
+        topic: "पूर्व बाल्यावस्था की विशेषताएँ",
+        question: "पूर्व बाल्यावस्था में बालक के व्यवहार एवं खेल के बारे में कौन-सा कथन सत्य है?",
+        options: [
+          "वह समूह के साथ नियमों में बंधकर घंटों एक ही खेल खेलता है।",
+          "बालक जिद्दी तथा बातों को अनसुना करने वाला होता है; वह अकेला खेलता है और एक खिलौने से ज्यादा समय तक नहीं खेलता।",
+          "वह अत्यंत आज्ञाकारी और विनम्र होता है।",
+          "वह खिलौनों में कोई रुचि नहीं लेता।"
+        ],
+        correctIndex: 1,
+        pollStats: [10, 78, 7, 5],
+        explanation: "पूर्व बाल्यावस्था में बालक जिद्दी तथा बातों को अनसुना करने वाला होता है; वह अकेला खेलता है और एक खिलौने से ज्यादा समय तक नहीं खेलता।"
+      },
+
+      // --- पृष्ठ 2: उत्तर बाल्यावस्था की 15 विशेषताएँ (प्रश्न 29 से 36) ---
+      {
+        id: 29,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "उत्तर बाल्यावस्था (6–12 वर्ष) के प्रमुख उपनाम कौन-से हैं?",
+        options: [
+          "खेलने की अवस्था (Play Age), विद्यालयी अवस्था (School Age), टोली/दल अवस्था (Gang Age)",
+          "खिलौनों की आयु, टोली पूर्व अवस्था, अन्वेषणात्मक आयु",
+          "संघर्ष एवं तनाव की अवस्था, पहचान संकट की अवस्था",
+          "सीखने का आदर्शकाल, गैर-सामाजिक अवस्था"
+        ],
+        correctIndex: 0,
+        pollStats: [81, 9, 6, 4],
+        explanation: "उत्तर बाल्यावस्था को खेलने की अवस्था (Play Age), विद्यालयी अवस्था (School Age) तथा टोली/दल अवस्था (Gang Age) कहा जाता है।"
+      },
+      {
+        id: 30,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "उत्तर बाल्यावस्था को माता-पिता के दृष्टिकोण से क्या कहा गया है, तथा इसे 'नाजुक अवस्था' (Critical Age) क्यों कहा जाता है?",
+        options: [
+          "समस्या अवस्था; शारीरिक कमजोरी के कारण",
+          "उत्पाती अवस्था (Troublesome Age); उपलब्धि अभिप्रेरक (Achievement Motive) के निर्मित होने के कारण",
+          "तैयारी अवस्था; भाषा विकास के कारण",
+          "अन्वेषणात्मक आयु; जिज्ञासा के कारण"
+        ],
+        correctIndex: 1,
+        pollStats: [12, 76, 7, 5],
+        explanation: "माता-पिता के दृष्टिकोण से उत्तर बाल्यावस्था 'उत्पाती अवस्था' (Troublesome Age) है, और उपलब्धि अभिप्रेरक के निर्मित होने के कारण इसे 'नाजुक अवस्था' (Critical Age) कहा जाता है।"
+      },
+      {
+        id: 31,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "उत्तर बाल्यावस्था में समूह (Gang) के प्रति बालक की निष्ठा किस प्रकार दिखाई देती है?",
+        options: [
+          "वह समूह से दूर अकेले रहना पसंद करता है।",
+          "समूह में रहना, साथियों के मध्य स्वीकार्यता का भाव, समूह के सदस्यों के प्रति वफादारी व उनके लिए दूसरों से लड़ाई मोल लेना तथा खेल के नियमों का पालन करना।",
+          "वह समूह के नियमों को तोड़कर विद्रोह करता है।",
+          "वह केवल विपरीत लिंग के समूह में रहता है।"
+        ],
+        correctIndex: 1,
+        pollStats: [7, 80, 7, 6],
+        explanation: "उत्तर बाल्यावस्था में बालक समूह में रहना पसंद करता है, अपने समूह के सदस्यों के प्रति वफादार होता है, उनके लिए दूसरों से लड़ाई मोल लेता है तथा साथियों के साथ खेलते हुए नियमों का पालन करता है।"
+      },
+      {
+        id: 32,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "कामोत्तेजना की दृष्टि से उत्तर बाल्यावस्था कैसी अवस्था मानी गई है, और इसे 'गंदी अवस्था' (Dirty Age) क्यों कहा जाता है?",
+        options: [
+          "कामोत्तेजना चरम पर होती है।",
+          "कामोत्तेजना की दृष्टि से यह सुप्त अवस्था (Latency Period) है तथा लापरवाही/साफ-सफाई पर ध्यान न देने के कारण इसे गंदी अवस्था (Dirty Age) कहा जाता है।",
+          "इस अवस्था में कोई संवेग नहीं होता।",
+          "यह केवल शैशवावस्था का नाम है।"
+        ],
+        correctIndex: 1,
+        pollStats: [8, 78, 8, 6],
+        explanation: "उत्तर बाल्यावस्था में काम प्रवृत्ति सुप्त रहती है (कामोत्तेजना की दृष्टि से सुप्त अवस्था) और कपड़े व स्वच्छता के प्रति लापरवाही के कारण इसे 'गंदी अवस्था' (Dirty Age) भी कहा जाता है।"
+      },
+      {
+        id: 33,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "डाक टिकट, कंचे, पत्थर आदि इकट्ठा करने की 'संग्रहण की प्रवृत्ति' तथा 'निरुद्देश्य घूमने की प्रवृत्ति' किस अवस्था की विशेषता है?",
+        options: [
+          "शैशवावस्था",
+          "पूर्व बाल्यावस्था",
+          "उत्तर बाल्यावस्था",
+          "किशोरावस्था"
+        ],
+        correctIndex: 2,
+        pollStats: [5, 11, 77, 7],
+        explanation: "उत्तर बाल्यावस्था में बालक में संग्रहण की प्रवृत्ति (डाक टिकट, कंचे आदि) तथा नई खोज करने व निरुद्देश्य घूमने की प्रवृत्ति बढ़ जाती है।"
+      },
+      {
+        id: 34,
+        topic: "उत्तर बाल्यावस्था की विशेषताएँ",
+        question: "किस मनोवैज्ञानिक ने उत्तर बाल्यावस्था को \"मिथ्या परिपक्वता की अवस्था\" (Pseudo-Maturity) कहा है?",
+        options: [
+          "वैलेन्टाइन (Valentine)",
+          "रॉस (Ross)",
+          "स्टेनले हॉल (Stanley Hall)",
+          "एरिक एरिक्सन (Erik Erikson)"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 81, 6, 4],
+        explanation: "रॉस (Ross) ने उत्तर बाल्यावस्था को 'मिथ्या परिपक्वता की अवस्था' कहा है, क्योंकि इस अवस्था में बालक में आत्मनिर्भरता की भावना आती है, वह व्यक्तिगत कार्य स्वयं करता है, जिम्मेदारी निभाता है और उसका स्वभाव बहिर्मुखी हो जाता है।"
+      },
+
+      // --- पृष्ठ 2: किशोरावस्था की 14 विशेषताएँ (प्रश्न 35 से 41) ---
+      {
+        id: 35,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "किशोरावस्था में सामाजिक गुणों एवं शारीरिक विकास के संबंध में क्या सत्य है?",
+        options: [
+          "शारीरिक विकास अत्यधिक तीव्र होता है और सहयोग का अभाव रहता है।",
+          "पुरुषोचित या स्त्रियोचित सामाजिक भूमिकाओं का न प्राप्त कर ऐसे सामाजिक गुणों (सहयोग, सद्भावना, सहनशीलता, आज्ञाकारिता आदि) का विकास होता है जो समूह के साथ विकसित हों, तथा शारीरिक विकास अपेक्षाकृत मंद गति से होता है।",
+          "बालक में कोई सामाजिक गुण विकसित नहीं होता।",
+          "बालक केवल खिलौनों से खेलता है।"
+        ],
+        correctIndex: 1,
+        pollStats: [10, 75, 8, 7],
+        explanation: "नोट्स के अनुसार इस चरण में सहयोग, सद्भावना, सहनशीलता, आज्ञाकारिता जैसे सामाजिक गुण समूह के साथ विकसित होते हैं और उत्तर बाल्यावस्था की तुलना में/परिवर्तन काल में शारीरिक विकास की गति अपेक्षाकृत मंद या संतुलित होती है।"
+      },
+      {
+        id: 36,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "किशोरावस्था को \"संघर्ष, तनाव, तूफान एवं विरोध की अवस्था\" तथा \"विकास की चरम अवस्था\" क्यों कहा जाता है?",
+        options: [
+          "क्योंकि इस अवस्था में बालक का मन अत्यधिक अशांत होता है, अवसरवाद का भाव रहता है तथा अपनी पहचान बनाने को लेकर संकट उत्पन्न होता है।",
+          "क्योंकि बालक पूर्णतः माता-पिता पर निर्भर रहता है।",
+          "क्योंकि बालक निरुद्देश्य कंचे इकट्ठा करता है।",
+          "क्योंकि इसमें संवेगात्मक स्थिरता आ जाती है।"
+        ],
+        correctIndex: 0,
+        pollStats: [82, 7, 5, 6],
+        explanation: "स्टेनले हॉल ने किशोरावस्था को संघर्ष, तनाव, तूफान एवं विरोध की अवस्था कहा है। इसमें विकास की चरम अवस्था, अवसरवाद का भाव और मन की अत्यधिक अशांति देखने को मिलती है।"
+      },
+      {
+        id: 37,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "किशोरावस्था में बालक के अंदर अपनी पहचान बनाने को लेकर उत्पन्न संकट को एरिक एरिक्सन (Erik Erikson) ने क्या कहा है?",
+        options: [
+          "मिथ्या परिपक्वता (Pseudo-Maturity)",
+          "अहम विशिष्टता की समस्या / पहचान संकट (Identity Crisis)",
+          "अन्वेषणात्मक आयु (Exploratory Age)",
+          "मूल प्रवृत्त्यात्मक व्यवहार (Basic Instinct)"
+        ],
+        correctIndex: 1,
+        pollStats: [8, 83, 5, 4],
+        explanation: "एरिक एरिक्सन ने किशोरावस्था में अपनी स्वतंत्र पहचान बनाने को लेकर उत्पन्न होने वाले द्वंद्व को 'अहम विशिष्टता की समस्या' या 'पहचान संकट' (Identity Crisis) कहा है।"
+      },
+      {
+        id: 38,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "किशोरावस्था में सामाजिक व्यवहार, व्यवस्था और खेल के प्रति बालक का दृष्टिकोण कैसा होता है?",
+        options: [
+          "सामाजिक व्यवहार समवयस्क समूह (Peer Group) के आदर्शों से प्रभावित होता है, व्यवस्था के प्रति विद्रोह की भावना होती है तथा सक्रिय खेल खेलना अधिक पसंद होता है।",
+          "वह केवल अकेले निष्क्रिय खेल खेलता है।",
+          "वह व्यवस्था का अंधानुकरण करता है।",
+          "वह समवयस्क समूह से घृणा करता है।"
+        ],
+        correctIndex: 0,
+        pollStats: [79, 8, 7, 6],
+        explanation: "किशोरावस्था में बालक का सामाजिक व्यवहार समवयस्क समूह के आदर्शों से प्रभावित होता है, उसमें व्यवस्था के प्रति विद्रोह की भावना रहती है और सक्रिय खेल खेलना अधिक पसंद होता है।"
+      },
+      {
+        id: 39,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "किशोरावस्था में स्वकेन्द्रित व्यवहार और पहचान के संबंध में कौन-सा कथन सही है?",
+        options: [
+          "इस अवस्था में बालक विशेष रूप से स्वकेन्द्रित (Self-centered) हो जाते हैं और अपनी स्वतंत्र पहचान बनाने में अधिक रुचि दिखाना प्रारंभ कर देते हैं।",
+          "बालक अपनी पहचान को लेकर बिल्कुल उदासीन रहते हैं।",
+          "बालक केवल माता-पिता की पहचान से संतुष्ट रहते हैं।",
+          "बालक में आत्म-चेतना का अभाव होता है।"
+        ],
+        correctIndex: 0,
+        pollStats: [77, 9, 8, 6],
+        explanation: "किशोरावस्था में किशोर विशेष रूप से स्वकेन्द्रित हो जाते हैं और समाज में अपनी एक स्वतंत्र पहचान बनाने में अधिक रुचि दिखाना प्रारंभ कर देते हैं।"
+      },
+      {
+        id: 40,
+        topic: "किशोरावस्था की विशेषताएँ",
+        question: "'नायक पूजा की भावना का उदय' (Hero Worship) तथा 'विरोधी मानसिक दशाएँ' किस अवस्था की प्रमुख विशेषताएँ हैं?",
+        options: [
+          "शैशवावस्था",
+          "पूर्व बाल्यावस्था",
+          "उत्तर बाल्यावस्था",
+          "किशोरावस्था"
+        ],
+        correctIndex: 3,
+        pollStats: [4, 7, 10, 79],
+        explanation: "किशोरावस्था संवेगात्मक दृष्टिकोण से बहुत अधिक चंचल और अस्थिर होती है; इसमें नायक पूजा की भावना का उदय (Hero Worship) तथा विरोधी मानसिक दशाएँ (कभी अत्यधिक प्रसन्न तो कभी निराश) देखने को मिलती हैं।"
+      },
+
+      // --- पृष्ठ 3: चलन कौशल (Gross & Fine Motor Skills) व तालिका (प्रश्न 41 से 50) ---
+      {
+        id: 41,
+        topic: "चलन कौशल (Motor Skills)",
+        question: "'स्थूल चलन कौशल' (Gross Motor Skills) में किस प्रकार की मांसपेशियों एवं अंगों का उपयोग होता है?",
+        options: [
+          "केवल उंगलियों और आँखों की सूक्ष्म पेशियों का",
+          "बड़ी पेशियों का उपयोग होता है अर्थात् इसमें भुजाओं और पैरों का उपयोग करना सम्मिलित है",
+          "केवल जीभ और होंठों की पेशियों का",
+          "केवल कलाई की सूक्ष्म पेशियों का"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 80, 5, 6],
+        explanation: "स्थूल चलन कौशल (Gross Motor Skills) में शरीर की बड़ी पेशियों का उपयोग होता है, अर्थात् इसमें भुजाओं और पैरों का उपयोग करना सम्मिलित है (जैसे दौड़ना, कूदना)।"
+      },
+      {
+        id: 42,
+        topic: "चलन कौशल (Motor Skills)",
+        question: "'सूक्ष्म चलन कौशल' (Fine Motor Skills) की मुख्य विशेषता क्या है?",
+        options: [
+          "इसमें बड़ी पेशियों का उपयोग होता है।",
+          "इसमें सूक्ष्म पेशियों का उपयोग होता है जो समन्वय का कार्य करती हैं; इसमें उंगलियों के प्रयोग में निपुणता तथा आँख व हाथ की क्रियाओं के मध्य समन्वय सम्मिलित है।",
+          "इसमें केवल पैरों से दौड़ना शामिल है।",
+          "इसका विकास केवल किशोरावस्था में होता है।"
+        ],
+        correctIndex: 1,
+        pollStats: [7, 81, 6, 6],
+        explanation: "सूक्ष्म चलन कौशल (Fine Motor Skills) में सूक्ष्म पेशियों का उपयोग होता है, जो उंगलियों के प्रयोग में निपुणता तथा आँख व हाथ की क्रियाओं के मध्य समन्वय (Eye-Hand Coordination) का कार्य करती हैं।"
+      },
+      {
+        id: 43,
+        topic: "चलन कौशल (Motor Skills)",
+        question: "सूक्ष्म चलन कौशल (Fine Motor Skills) में मुख्यतः किस अवस्था के दौरान विशेष सुधार होता है?",
+        options: [
+          "शैशवावस्था (0 से 1 वर्ष) में",
+          "पूर्व बाल्यावस्था (3 से 5 वर्ष) में",
+          "किशोरावस्था (15 से 18 वर्ष) में",
+          "वृद्धावस्था में"
+        ],
+        correctIndex: 1,
+        pollStats: [10, 79, 7, 4],
+        explanation: "नोट्स के अनुसार सूक्ष्म चलन कौशल में पूर्व बाल्यावस्था (3 से 5 वर्ष) के दौरान विशेष सुधार होता है।"
+      },
+      {
+        id: 44,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "3 वर्ष की आयु में बालक के 'स्थूल चलन कौशल' (Gross Motor Skills) के अंतर्गत कौन-सी क्रियाएँ आती हैं?",
+        options: [
+          "उछलना, कूदना, दौड़ना",
+          "ब्लॉक बनाना और तर्जनी व अंगूठे से वस्तु उठाना",
+          "चित्र्यात्मक पहेलियों को जोड़ना",
+          "लिखना और पेंटिंग्स बनाना"
+        ],
+        correctIndex: 0,
+        pollStats: [78, 10, 7, 5],
+        explanation: "पूर्व बाल्यावस्था की तालिका के अनुसार 3 वर्ष की आयु में स्थूल चलन कौशल के अंतर्गत 'उछलना, कूदना, दौड़ना' सम्मिलित है।"
+      },
+      {
+        id: 45,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "3 वर्ष की आयु में बालक के 'सूक्ष्म चलन कौशल' (Fine Motor Skills) का सही उदाहरण कौन-सा है?",
+        options: [
+          "सीढ़ियों पर एक-एक पैर रखते हुए चढ़ना",
+          "ब्लॉक बनाना, तर्जनी एवं अंगूठे की सहायता से वस्तुओं को उठाना",
+          "दौड़ प्रतिस्पर्धा का आनंद लेना",
+          "तेज दौड़ना"
+        ],
+        correctIndex: 1,
+        pollStats: [9, 80, 6, 5],
+        explanation: "3 वर्ष की आयु में सूक्ष्म चलन कौशल के अंतर्गत बालक 'ब्लॉक बनाना तथा तर्जनी एवं अंगूठे की सहायता से वस्तुओं को उठाना' सीख लेता है।"
+      },
+      {
+        id: 46,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "4 वर्ष की आयु में 'प्रत्येक पायदान/सीढ़ियों पर एक-एक पैर रखते हुए चढ़ना एवं उतरना' किस चलन कौशल का उदाहरण है?",
+        options: [
+          "सूक्ष्म चलन कौशल (Fine Motor Skill)",
+          "स्थूल चलन कौशल (Gross Motor Skill)",
+          "भाषाई कौशल",
+          "संवेगात्मक कौशल"
+        ],
+        correctIndex: 1,
+        pollStats: [12, 77, 6, 5],
+        explanation: "4 वर्ष की आयु में प्रत्येक पायदान/सीढ़ियों पर एक-एक पैर रखते हुए चढ़ना एवं उतरना पैरों की बड़ी मांसपेशियों से जुड़ा कार्य है, अतः यह 'स्थूल चलन कौशल' है।"
+      },
+      {
+        id: 47,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "4 वर्ष की आयु में बालक का 'सूक्ष्म चलन कौशल' (Fine Motor Skill) किस क्रिया में परिलक्षित होता है?",
+        options: [
+          "उछलने और कूदने में",
+          "चित्र्यात्मक पहेलियों (Picture Puzzles) को भली भांति जोड़ने में",
+          "तेज दौड़ने में",
+          "सीढ़ियों से उतरने में"
+        ],
+        correctIndex: 1,
+        pollStats: [7, 81, 6, 6],
+        explanation: "4 वर्ष की आयु में सूक्ष्म चलन कौशल के अंतर्गत बालक 'चित्र्यात्मक पहेलियों को भली भांति जोड़ना' सीख जाता है।"
+      },
+      {
+        id: 48,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "5 वर्ष की आयु में 'तेज दौड़ना, दौड़ प्रतिस्पर्धा का आनंद' किस श्रेणी का कौशल है?",
+        options: [
+          "5 वर्ष की आयु का स्थूल चलन कौशल (Gross Motor Skill)",
+          "5 वर्ष की आयु का सूक्ष्म चलन कौशल (Fine Motor Skill)",
+          "3 वर्ष की आयु का सूक्ष्म चलन कौशल",
+          "4 वर्ष की आयु का सूक्ष्म चलन कौशल"
+        ],
+        correctIndex: 0,
+        pollStats: [80, 10, 5, 5],
+        explanation: "5 वर्ष की आयु में स्थूल चलन कौशल के रूप में बालक 'तेज दौड़ना तथा दौड़ प्रतिस्पर्धा का आनंद' लेने लगता है।"
+      },
+      {
+        id: 49,
+        topic: "पूर्व बाल्यावस्था में चलन कौशल",
+        question: "5 वर्ष की आयु में 'हाथ, भुजा एवं शरीर का आँख की गति के साथ समन्वय जैसे : लिखना, पेंटिंग्स बनाना' किस कौशल को दर्शाता है?",
+        options: [
+          "स्थूल चलन कौशल (Gross Motor Skill)",
+          "सूक्ष्म चलन कौशल (Fine Motor Skill)",
+          "केवल शारीरिक शक्ति",
+          "मूल प्रवृत्त्यात्मक क्रिया"
+        ],
+        correctIndex: 1,
+        pollStats: [11, 82, 4, 3],
+        explanation: "5 वर्ष की आयु में सूक्ष्म चलन कौशल के अंतर्गत 'हाथ, भुजा एवं शरीर का आँख की गति के साथ समन्वय जैसे : लिखना, पेंटिंग्स बनाना' सम्मिलित है।"
+      },
+      {
+        id: 50,
+        topic: "गामक कौशल के विकास के कारक",
+        question: "गामक कौशल (Motor Skills) के विकास में सम्मिलित तीन प्रमुख कारक कौन-से हैं?",
+        options: [
+          "गति (Speed), शक्ति (Strength), समन्वय (Co-ordination)",
+          "स्मृति, चिंतन, तर्क",
+          "वंशानुक्रम, वातावरण, परिपक्वता",
+          "अभिप्रेरणा, रुचि, अवधान"
+        ],
+        correctIndex: 0,
+        pollStats: [84, 6, 6, 4],
+        explanation: "अध्ययन नोट्स के अनुसार गामक कौशल (Motor Skills) के विकास में तीन प्रमुख कारक सम्मिलित हैं: 1. गति (Speed), 2. शक्ति (Strength), तथा 3. समन्वय (Co-ordination)।"
+      }
+    ];
+
+    // =========================================================================
+    // 2. एप्लिकेशन स्टेट
+    // =========================================================================
+    let userAnswers = {};
+    let currentReviewFilter = 'wrong';
+    const optionLabels = ['A', 'B', 'C', 'D'];
+
+    // =========================================================================
+    // 3. क्लिपबोर्ड कॉपी एवं टोस्ट नोटिफिकेशन
+    // =========================================================================
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-box');
+      const toast = document.createElement('div');
+      const bgClass =
+        type === 'success'
+          ? 'bg-emerald-600 text-white'
+          : type === 'error'
+          ? 'bg-rose-600 text-white'
+          : 'bg-slate-900 dark:bg-[#2AABEE] text-white';
+
+      toast.className = `${bgClass} px-4 py-2.5 rounded-2xl shadow-xl text-xs sm:text-sm font-bold flex items-center gap-2 animate-pop-in pointer-events-auto`;
+      toast.innerHTML = `<span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        toast.style.transition = 'all 0.25s ease';
+        setTimeout(() => toast.remove(), 260);
+      }, 2400);
+    }
+
+    function copyTextFallback(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+      return copied;
+    }
+
+    function copySocialLink(url, label) {
+      const ok = copyTextFallback(url);
+      if (ok) {
+        showToast(`✅ लिंक कॉपी हो गया! (${label})`, 'success');
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard
+          .writeText(url)
+          .then(() => showToast(`✅ लिंक कॉपी हो गया! (${label})`, 'success'))
+          .catch(() => showToast(`लिंक: ${url}`, 'info'));
+      } else {
+        showToast(`लिंक: ${url}`, 'info');
+      }
+    }
+
+    // =========================================================================
+    // 4. थीम टॉगल (लाइट / डार्क टेलीग्राम मोड)
+    // =========================================================================
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const iconDark = document.getElementById('theme-icon-dark');
+    const iconLight = document.getElementById('theme-icon-light');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        document.documentElement.classList.add('dark');
+        iconDark.classList.remove('hidden');
+        iconLight.classList.add('hidden');
+      } else {
+        document.documentElement.classList.remove('dark');
+        iconDark.classList.add('hidden');
+        iconLight.classList.remove('hidden');
+      }
+    }
+
+    let isDarkMode = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(isDarkMode);
+
+    themeToggleBtn.addEventListener('click', () => {
+      isDarkMode = !isDarkMode;
+      applyTheme(isDarkMode);
+    });
+
+    // =========================================================================
+    // 5. प्रश्न नेविगेटर व टेलीग्राम पोल कार्ड रेंडरिंग
+    // =========================================================================
+    function renderNavigator() {
+      const navGrid = document.getElementById('question-nav-grid');
+      navGrid.innerHTML = '';
+
+      quizQuestions.forEach((q) => {
+        const ans = userAnswers[q.id];
+        let btnStyle =
+          'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-[#2AABEE]';
+
+        if (ans !== undefined) {
+          if (ans === q.correctIndex) {
+            btnStyle = 'bg-emerald-500 text-white border-emerald-600 shadow-sm';
+          } else {
+            btnStyle = 'bg-rose-500 text-white border-rose-600 shadow-sm';
+          }
+        }
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = q.id;
+        btn.title = `प्रश्न ${q.id} पर जाएँ`;
+        btn.className = `h-7 sm:h-8 rounded-lg border text-xs font-bold transition cursor-pointer ${btnStyle}`;
+        btn.onclick = () => {
+          const card = document.getElementById(`poll-card-${q.id}`);
+          if (card) {
+            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        };
+        navGrid.appendChild(btn);
+      });
+    }
+
+    function renderQuizFeed() {
+      const feed = document.getElementById('quiz-feed');
+      feed.innerHTML = '';
+
+      quizQuestions.forEach((q) => {
+        const selectedIdx = userAnswers[q.id];
+        const isAnswered = selectedIdx !== undefined;
+        const isCorrect = isAnswered && selectedIdx === q.correctIndex;
+
+        const card = document.createElement('article');
+        card.id = `poll-card-${q.id}`;
+        card.className =
+          'bg-white dark:bg-[#17212B] rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200/80 dark:border-slate-800 transition-all';
+
+        let statusBadge = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-500/10 text-[#229ED9] dark:text-[#2AABEE]">टेलीग्राम क्विज़ • ${q.topic}</span>`;
+        if (isAnswered) {
+          if (isCorrect) {
+            statusBadge = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">✅ सही उत्तर (+1 अंक)</span>`;
+          } else {
+            statusBadge = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/15 text-rose-700 dark:text-rose-300">❌ गलत उत्तर (-0.33 अंक)</span>`;
+          }
+        }
+
+        const optionsHtml = q.options
+          .map((optText, idx) => {
+            const label = optionLabels[idx];
+            const pct = q.pollStats ? q.pollStats[idx] : 25;
+
+            let wrapperClass =
+              'border-slate-200 dark:border-slate-700/90 bg-slate-50/70 dark:bg-[#182533] hover:border-[#2AABEE] hover:bg-sky-50/70 dark:hover:bg-[#1e2f42] cursor-pointer';
+            let circleClass =
+              'border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800';
+            let barFillClass = 'bg-slate-300/30 dark:bg-slate-600/20';
+            let iconHtml = `<span class="text-xs font-bold">${label}</span>`;
+            let rightMetaHtml = '';
+
+            if (isAnswered) {
+              if (idx === q.correctIndex) {
+                wrapperClass = 'border-emerald-500 bg-emerald-500/5 dark:bg-emerald-500/10 cursor-default';
+                circleClass = 'border-emerald-500 bg-emerald-500 text-white';
+                barFillClass = 'bg-emerald-500/20 dark:bg-emerald-500/25';
+                iconHtml = '✓';
+                rightMetaHtml = `
+                  <div class="flex items-center gap-1.5 shrink-0 z-10">
+                    <span class="text-[11px] font-extrabold text-emerald-700 dark:text-emerald-300">सही</span>
+                    <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-300">${pct}%</span>
+                  </div>
+                `;
+              } else if (idx === selectedIdx && idx !== q.correctIndex) {
+                wrapperClass = 'border-rose-500 bg-rose-500/5 dark:bg-rose-500/10 cursor-default';
+                circleClass = 'border-rose-500 bg-rose-500 text-white';
+                barFillClass = 'bg-rose-500/20 dark:bg-rose-500/25';
+                iconHtml = '✕';
+                rightMetaHtml = `
+                  <div class="flex items-center gap-1.5 shrink-0 z-10">
+                    <span class="text-[11px] font-extrabold text-rose-700 dark:text-rose-300">आपका चुनाव</span>
+                    <span class="text-xs font-extrabold text-rose-700 dark:text-rose-300">${pct}%</span>
+                  </div>
+                `;
+              } else {
+                wrapperClass = 'border-slate-200/70 dark:border-slate-800 opacity-75 cursor-default';
+                rightMetaHtml = `
+                  <span class="text-xs font-bold text-slate-500 dark:text-slate-400 shrink-0 z-10">${pct}%</span>
+                `;
+              }
+            }
+
+            const progressFillOverlay = isAnswered
+              ? `<div class="poll-bar-fill absolute inset-y-0 left-0 ${barFillClass} pointer-events-none" style="width: ${pct}%"></div>`
+              : '';
+
+            return `
+              <button type="button"
+                ${isAnswered ? 'disabled' : `onclick="selectOption(${q.id}, ${idx})"`}
+                class="relative overflow-hidden w-full text-left flex items-center justify-between gap-3 p-3 sm:p-3.5 rounded-xl border-2 transition-all ${wrapperClass}">
+                ${progressFillOverlay}
+                <div class="relative z-10 flex items-start gap-3">
+                  <span class="w-7 h-7 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs transition ${circleClass}">
+                    ${iconHtml}
+                  </span>
+                  <span class="text-sm sm:text-base font-medium text-slate-800 dark:text-slate-100 leading-snug">
+                    ${optText}
+                  </span>
+                </div>
+                ${rightMetaHtml}
+              </button>
+            `;
+          })
+          .join('');
+
+        const explanationHtml = isAnswered
+          ? `
+            <div class="mt-3.5 p-3.5 rounded-xl bg-amber-500/10 dark:bg-amber-500/15 border border-amber-400/40 animate-pop-in">
+              <div class="flex items-center gap-1.5 text-xs font-extrabold text-amber-800 dark:text-amber-300 mb-1">
+                <span>💡 व्याख्या (Explanation):</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                ${q.explanation}
+              </p>
+            </div>
+          `
+          : '';
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+            <span class="text-xs font-extrabold text-[#229ED9] dark:text-[#2AABEE]">
+              प्रश्न ${q.id} / ${quizQuestions.length}
+            </span>
+            ${statusBadge}
+          </div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3.5">
+            ${q.question}
+          </h3>
+          <div class="space-y-2.5">
+            ${optionsHtml}
+          </div>
+          ${explanationHtml}
+        `;
+
+        feed.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // 6. रियलटाइम मूल्यांकन एवं 1/3 नेगेटिव मार्किंग गणना
+    // =========================================================================
+    function calculateStats() {
+      let attempted = 0;
+      let correct = 0;
+      let wrong = 0;
+
+      quizQuestions.forEach((q) => {
+        const ans = userAnswers[q.id];
+        if (ans !== undefined) {
+          attempted++;
+          if (ans === q.correctIndex) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        }
+      });
+
+      const total = quizQuestions.length;
+      const skipped = total - attempted;
+      const negativeDeduction = wrong * (1 / 3);
+      const netScore = correct - negativeDeduction;
+
+      return {
+        total,
+        attempted,
+        correct,
+        wrong,
+        skipped,
+        negativeDeduction,
+        netScore,
+      };
+    }
+
+    function updateLiveHeaderStats() {
+      const stats = calculateStats();
+      document.getElementById('stat-total').textContent = stats.total;
+      document.getElementById('stat-correct').textContent = stats.correct;
+      document.getElementById('stat-wrong').textContent = stats.wrong;
+      document.getElementById('stat-unanswered').textContent = stats.skipped;
+      document.getElementById('stat-score').textContent = stats.netScore.toFixed(2);
+
+      const pct = (stats.attempted / stats.total) * 100;
+      document.getElementById('live-progress-bar').style.width = `${pct}%`;
+    }
+
+    function selectOption(questionId, optionIndex) {
+      if (userAnswers[questionId] !== undefined) return;
+      userAnswers[questionId] = optionIndex;
+
+      updateLiveHeaderStats();
+      renderNavigator();
+      renderQuizFeed();
+
+      const resSec = document.getElementById('final-result-section');
+      if (!resSec.classList.contains('hidden')) {
+        populateFinalResult();
+      }
+
+      const stats = calculateStats();
+      if (stats.attempted === stats.total) {
+        showToast('🎉 सभी 50 प्रश्न पूर्ण! नीचे अपना अंतिम परिणाम देखें।', 'success');
+      }
+    }
+
+    function scrollToNextUnanswered() {
+      const nextQ = quizQuestions.find((q) => userAnswers[q.id] === undefined);
+      if (nextQ) {
+        const el = document.getElementById(`poll-card-${nextQ.id}`);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        showToast('✅ आपने सभी 50 प्रश्नों के उत्तर दे दिए हैं!', 'success');
+        showFinalResult();
+      }
+    }
+
+    // =========================================================================
+    // 7. अंतिम परिणाम डैशबोर्ड एवं गलतियों का विश्लेषण
+    // =========================================================================
+    function showFinalResult() {
+      const resSection = document.getElementById('final-result-section');
+      resSection.classList.remove('hidden');
+      populateFinalResult();
+      resSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function populateFinalResult() {
+      const stats = calculateStats();
+      const accuracy = stats.attempted > 0 ? ((stats.correct / stats.attempted) * 100).toFixed(1) : '0.0';
+      const totalPct = Math.max(0, (stats.netScore / stats.total) * 100).toFixed(1);
+
+      document.getElementById('res-final-score').textContent = stats.netScore.toFixed(2);
+      document.getElementById('res-attempted').textContent = stats.attempted;
+      document.getElementById('res-correct').textContent = stats.correct;
+      document.getElementById('res-positive-marks').textContent = `+${stats.correct.toFixed(2)} अंक`;
+      document.getElementById('res-wrong').textContent = stats.wrong;
+      document.getElementById('res-negative-marks').textContent = `-${stats.negativeDeduction.toFixed(2)} अंक`;
+      document.getElementById('res-skipped').textContent = stats.skipped;
+      document.getElementById('res-percentage').textContent = `${totalPct}%`;
+      document.getElementById('res-accuracy').textContent = `सटीकता: ${accuracy}%`;
+
+      const badge = document.getElementById('result-badge');
+      const banner = document.getElementById('res-feedback-banner');
+
+      if (stats.netScore >= 40) {
+        badge.textContent = '🌟 उत्कृष्ट प्रदर्शन (ग्रेड A+ • टॉपर स्तर)';
+        badge.className = 'px-4 py-1.5 rounded-2xl font-bold text-xs sm:text-sm bg-emerald-500/15 text-emerald-700 dark:text-emerald-300';
+        banner.innerHTML = `अद्भुत प्रदर्शन! आपने 50 में से <strong>${stats.netScore.toFixed(2)} शुद्ध अंक</strong> (${totalPct}%) प्राप्त किए हैं। REET व CTET परीक्षा में आपकी बाल विकास एवं चलन कौशल की पकड़ अत्यंत मजबूत है।`;
+      } else if (stats.netScore >= 28) {
+        badge.textContent = '👍 बहुत अच्छा प्रयास (ग्रेड B • सराहनीय)';
+        badge.className = 'px-4 py-1.5 rounded-2xl font-bold text-xs sm:text-sm bg-sky-500/15 text-sky-700 dark:text-sky-300';
+        banner.innerHTML = `अच्छा स्कोर! आपका शुद्ध स्कोर <strong>${stats.netScore.toFixed(2)} / 50</strong> (${totalPct}%) रहा। नीचे दी गई <strong>${stats.wrong} गलतियों</strong> का पुनरावलोकन करके आप नेगेटिव मार्किंग से बच सकते हैं।`;
+      } else {
+        badge.textContent = '📚 अभ्यास व पुनरावृत्ति आवश्यक (ग्रेड C)';
+        badge.className = 'px-4 py-1.5 rounded-2xl font-bold text-xs sm:text-sm bg-amber-500/15 text-amber-700 dark:text-amber-300';
+        banner.innerHTML = `आपका शुद्ध स्कोर <strong>${stats.netScore.toFixed(2)} / 50</strong> रहा (1/3 नेगेटिव मार्किंग के कारण <strong>-${stats.negativeDeduction.toFixed(2)} अंक</strong> कटे)। नीचे दी गई गलतियों और उनकी व्याख्या को ध्यान से पढ़ें।`;
+      }
+
+      if (stats.wrong === 0 && currentReviewFilter === 'wrong') {
+        setReviewFilter('all');
+      } else {
+        renderReviewList();
+      }
+    }
+
+    function setReviewFilter(filter) {
+      currentReviewFilter = filter;
+      document.querySelectorAll('.filter-tab').forEach((btn) => {
+        const f = btn.getAttribute('data-filter');
+        if (f === filter) {
+          btn.className =
+            'filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-[#2AABEE] text-white cursor-pointer transition shadow-sm';
+        } else {
+          btn.className =
+            'filter-tab px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 cursor-pointer transition';
+        }
+      });
+      renderReviewList();
+    }
+
+    function renderReviewList() {
+      const list = document.getElementById('review-list');
+      list.innerHTML = '';
+
+      const filtered = quizQuestions.filter((q) => {
+        const ans = userAnswers[q.id];
+        if (currentReviewFilter === 'wrong') return ans !== undefined && ans !== q.correctIndex;
+        if (currentReviewFilter === 'correct') return ans !== undefined && ans === q.correctIndex;
+        if (currentReviewFilter === 'skipped') return ans === undefined;
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        const emptyMsg =
+          currentReviewFilter === 'wrong'
+            ? '🎉 बधाई हो! इस श्रेणी में आपकी एक भी गलती नहीं हुई है।'
+            : currentReviewFilter === 'skipped'
+            ? '✅ आपने सभी 50 प्रश्न हल किए हैं, कोई भी प्रश्न अनुत्तरित नहीं है।'
+            : 'इस फ़िल्टर में कोई प्रश्न उपलब्ध नहीं है।';
+        list.innerHTML = `
+          <div class="p-5 rounded-2xl bg-slate-100 dark:bg-slate-800/70 text-center text-sm font-bold text-slate-600 dark:text-slate-300">
+            ${emptyMsg}
+          </div>
+        `;
+        return;
+      }
+
+      filtered.forEach((q) => {
+        const ans = userAnswers[q.id];
+        const isCorrect = ans !== undefined && ans === q.correctIndex;
+        const isWrong = ans !== undefined && ans !== q.correctIndex;
+
+        const borderColor = isWrong
+          ? 'border-rose-400/60 bg-rose-500/5 dark:bg-rose-500/10'
+          : isCorrect
+          ? 'border-emerald-400/60 bg-emerald-500/5 dark:bg-emerald-500/10'
+          : 'border-slate-300/70 bg-slate-50 dark:bg-slate-800/50';
+
+        const statusTag = isWrong
+          ? `<span class="text-xs font-extrabold text-rose-600 dark:text-rose-400">❌ गलत (-0.33 अंक)</span>`
+          : isCorrect
+          ? `<span class="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">✅ सही (+1.00 अंक)</span>`
+          : `<span class="text-xs font-extrabold text-amber-600 dark:text-amber-400">⏭️ अनुत्तरित (0 अंक)</span>`;
+
+        const userChoiceText =
+          ans !== undefined
+            ? `(${optionLabels[ans]}) ${q.options[ans]}`
+            : 'कोई विकल्प नहीं चुना गया';
+
+        const correctChoiceText = `(${optionLabels[q.correctIndex]}) ${q.options[q.correctIndex]}`;
+
+        const item = document.createElement('div');
+        item.className = `p-4 rounded-2xl border ${borderColor} space-y-2`;
+        item.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-extrabold text-[#229ED9] dark:text-[#2AABEE]">प्रश्न ${q.id} • ${q.topic}</span>
+            ${statusTag}
+          </div>
+          <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">${q.question}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm pt-1">
+            <div class="p-2.5 rounded-xl ${isWrong ? 'bg-rose-500/15 text-rose-800 dark:text-rose-200' : 'bg-white/80 dark:bg-slate-900/60 text-slate-700 dark:text-slate-300'}">
+              <strong>आपका चुना उत्तर:</strong> ${userChoiceText}
+            </div>
+            <div class="p-2.5 rounded-xl bg-emerald-500/15 text-emerald-800 dark:text-emerald-200">
+              <strong>सही उत्तर:</strong> ${correctChoiceText}
+            </div>
+          </div>
+          <div class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 bg-white/70 dark:bg-slate-900/50 p-2.5 rounded-xl">
+            <strong>💡 व्याख्या:</strong> ${q.explanation}
+          </div>
+        `;
+        list.appendChild(item);
+      });
+    }
+
+    function copyResultSummary() {
+      const stats = calculateStats();
+      const summaryText =
+        `📊 शिक्षा मनोविज्ञान : बाल विकास, अवस्थाएँ एवं चलन कौशल (REET/CTET 50 प्रश्न क्विज़)\n` +
+        `✅ सही: ${stats.correct} | ❌ गलत: ${stats.wrong} | ⏭️ अनुत्तरित: ${stats.skipped}\n` +
+        `🏆 शुद्ध स्कोर (1/3 नेगेटिव मार्किंग सहित): ${stats.netScore.toFixed(2)} / ${stats.total}\n` +
+        `📲 Telegram: https://t.me/bhombhati | Instagram: https://instagram.com/bhombhati9`;
+
+      const ok = copyTextFallback(summaryText);
+      if (ok) {
+        showToast('📤 आपका 50 प्रश्नों का स्कोरकार्ड कॉपी हो गया!', 'success');
+      } else {
+        showToast('स्कोरकार्ड तैयार है!', 'info');
+      }
+    }
+
+    function restartQuiz() {
+      userAnswers = {};
+      currentReviewFilter = 'wrong';
+      document.getElementById('final-result-section').classList.add('hidden');
+      updateLiveHeaderStats();
+      renderNavigator();
+      renderQuizFeed();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast('🔄 क्विज़ पुनः प्रारंभ कर दी गई है!', 'info');
+    }
+
+    // लोड होने पर क्विज़ प्रारंभ करें
+    window.addEventListener('DOMContentLoaded', () => {
+      updateLiveHeaderStats();
+      renderNavigator();
+      renderQuizFeed();
+    });
+  </script>
+</body>
+</html>
